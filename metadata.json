@@ -1,0 +1,8 @@
+{
+  "name": "XiaoAI Camping Assistant",
+  "description": "A smart AI-driven camping assistant interface that helps with campsite selection, booking, navigation, and smart device management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
