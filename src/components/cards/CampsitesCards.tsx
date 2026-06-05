@@ -19,7 +19,7 @@ import valleyStreamImg from "../../assets/images/valley_stream_1780658495337.png
 export function CampsitesSequence() {
   return (
     <>
-      <AIBubble>
+      <AIBubble delay={0.6}>
         <SystemText>我找到了 3 个今天比较适合家庭露营的地点。</SystemText>
         <div className="flex overflow-x-auto gap-3 py-2 no-scrollbar snap-x mt-2 w-[85vw] max-w-[340px]">
           {/* Card 1 */}
@@ -198,7 +198,7 @@ export function CampsitesSequence() {
         </div>
       </AIBubble>
 
-      <AIBubble>
+      <AIBubble delay={1.2}>
         <SystemText>
           我会综合可预约情况、汽车电量、路况等，帮你推荐一个最合适的选择。
         </SystemText>
@@ -231,7 +231,7 @@ export function CampsitesSequence() {
 
 export function RecommendationSequence() {
   return (
-    <AIBubble>
+    <AIBubble delay={1.8}>
       <SystemText>
         我更推荐：<span className="font-bold text-[#d96b27]">湖畔家庭营地</span>
       </SystemText>

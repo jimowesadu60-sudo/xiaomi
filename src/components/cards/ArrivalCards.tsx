@@ -12,7 +12,7 @@ import {
 export function ArrivalSequence() {
   return (
     <>
-      <AIBubble>
+      <AIBubble delay={0.6}>
         <div className="rounded-xl overflow-hidden mb-2">
           <img
             src="https://lh3.googleusercontent.com/aida-public/AB6AXuD5T7mZcB4rkMpyF2rgKskqejh_j-mTyIGRPVeA31Jb9U-lgtDMGmSOcnwqY0cRUeNN55yYz5JX6fjz6z3In877-TqbyxEQcDEKd13FA7LQqKpCHPp6kJYF1XeRQdiR3VDbnBRVF4UBP2aDP9LSTUl9wxyfBwtqkuPVxhKaAZE1X9t_0gsj2j1aAL6kGtae0_7yc3-y8pOPeq5DTr9FyU01aFCs1_ZqDVQp5iajQrdu8mH0rpxBuzpsFtDsteD8Yihm7QIKK130vy1A"
@@ -51,7 +51,7 @@ export function ArrivalSequence() {
         </div>
       </AIBubble>
 
-      <AIBubble showAvatar={false}>
+      <AIBubble showAvatar={false} delay={1.2}>
         <div className="glass-card rounded-2xl overflow-hidden border border-surface-variant/30 mt-1">
           <div className="p-3 bg-secondary-container/20 flex justify-between items-center text-xs">
             <div className="flex items-center gap-1.5 text-secondary font-semibold">
@@ -88,7 +88,7 @@ export function ArrivalSequence() {
         </div>
       </AIBubble>
 
-      <AIBubble showAvatar={false}>
+      <AIBubble showAvatar={false} delay={1.8}>
         <SystemText>我已根据家庭出行场景，为你开启亲子模式。</SystemText>
         <div className="glass-card rounded-2xl p-4 border border-primary/20 mt-2 relative overflow-hidden bg-primary/5">
           <div className="flex items-center gap-2 mb-3">

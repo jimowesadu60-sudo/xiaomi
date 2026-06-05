@@ -1,6 +1,6 @@
 import { Mic, ArrowUp } from "lucide-react";
 import { cn } from "../lib/utils";
-import { useState } from "react";
+import { useState, ReactNode } from "react";
 
 type InputAreaProps = {
   step: number;
@@ -104,7 +104,7 @@ function ActionButton({
   highlight,
   className,
 }: {
-  children: React.ReactNode;
+  children: ReactNode;
   onClick: () => void;
   highlight?: boolean;
   className?: string;

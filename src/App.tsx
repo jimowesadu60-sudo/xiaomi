@@ -24,11 +24,27 @@ export default function App() {
   };
 
   useEffect(() => {
-    // Scroll with a small delay so DOM has time to render new content.
-    setTimeout(() => {
-      messagesEndRef.current?.scrollIntoView({ behavior: 'smooth' });
-    }, 100);
+    // Scroll automatically when the chat container height changes
+    const chatContainer = messagesEndRef.current?.parentElement;
+    const mainScrollArea = messagesEndRef.current?.closest('main');
+    if (!chatContainer || !mainScrollArea) return;
+
+    let isUserScrolling = false;
+
+    const observer = new ResizeObserver(() => {
+      // If we are within 200px of the bottom, aggressively stick to the bottom
+      // during the height expansion animation.
+      const isNearBottom = mainScrollArea.scrollHeight - mainScrollArea.scrollTop - mainScrollArea.clientHeight < 200;
+      
+      if (isNearBottom && !isUserScrolling) {
+        mainScrollArea.scrollTop = mainScrollArea.scrollHeight;
+      }
+    });
+
+    observer.observe(chatContainer);
+    return () => observer.disconnect();
   }, [step]);
+
 
   return (
     <div className="mx-auto w-full max-w-[390px] h-screen overflow-hidden bg-background flex flex-col relative shadow-2xl sm:border-x border-surface-variant/30">

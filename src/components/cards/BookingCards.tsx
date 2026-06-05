@@ -4,7 +4,7 @@ import { CheckCircle2, BadgeCheck } from "lucide-react";
 export function BookingSequence() {
   return (
     <>
-      <AIBubble>
+      <AIBubble delay={0.6}>
         <div className="bg-white p-5 rounded-2xl border border-outline-variant/30 shadow-sm">
           <h3 className="text-[15px] font-bold text-[#d96b27] mb-4">
             预约支付确认
@@ -40,7 +40,7 @@ export function BookingSequence() {
 export function SuccessRouteSequence() {
   return (
     <>
-      <AIBubble>
+      <AIBubble delay={0.6}>
         <div className="bg-white p-5 rounded-2xl shadow-sm border border-outline-variant/30 mb-3">
           <div className="flex items-center gap-3 mb-4">
             <div className="w-10 h-10 rounded-full bg-[#e6fcf5] flex items-center justify-center">

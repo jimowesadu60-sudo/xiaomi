@@ -13,7 +13,7 @@ import { SystemText, AIBubble } from "../ChatBubble";
 export function AssessmentSequence() {
   return (
     <>
-      <AIBubble>
+      <AIBubble delay={0.6}>
         <SystemText>我先帮你判断一下今天是否适合家庭露营。</SystemText>
         <div className="bg-white rounded-2xl p-4 shadow-sm border border-outline-variant/30 mt-2">
           <div className="flex justify-between items-center mb-4">
@@ -66,7 +66,7 @@ export function AssessmentSequence() {
         </div>
       </AIBubble>
 
-      <AIBubble showAvatar={false}>
+      <AIBubble showAvatar={false} delay={1.2}>
         <SystemText>
           今天整体适合家庭露营。建议选择近郊、停车方便、有基础设施的营地。
         </SystemText>
@@ -130,7 +130,7 @@ export function AssessmentSequence() {
         </div>
       </AIBubble>
 
-      <AIBubble showAvatar={false}>
+      <AIBubble showAvatar={false} delay={1.8}>
         <SystemText>我接下来帮你筛选附近适合家庭露营的地点。</SystemText>
       </AIBubble>
     </>

@@ -4,7 +4,7 @@ import { CircleDot, Tent, Sun, Route } from "lucide-react";
 export function TimelineSequence() {
   return (
     <>
-      <AIBubble>
+      <AIBubble delay={0.6}>
         <div className="bg-white rounded-2xl shadow-sm border border-outline-variant/30 overflow-hidden relative mb-2">
           {/* left border highlight */}
           <div className="absolute left-0 top-0 bottom-0 w-1 bg-[#d96b27]"></div>
@@ -68,7 +68,7 @@ export function TimelineSequence() {
           </div>
         </div>
       </AIBubble>
-      <AIBubble showAvatar={false}>
+      <AIBubble showAvatar={false} delay={1.2}>
         <SystemText>我为你预约 16:30–19:30 这个时间段，可以吗？</SystemText>
       </AIBubble>
     </>

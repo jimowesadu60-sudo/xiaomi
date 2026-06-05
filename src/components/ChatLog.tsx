@@ -42,7 +42,7 @@ export function ChatLog({
       {step >= 3 && (
         <>
           {messages[3] && <UserBubble>{messages[3]}</UserBubble>}
-          <AIBubble>
+          <AIBubble delay={0.6}>
             <SystemText>
               好的，我来帮你规划出发和预约时间。你希望几点出发？
             </SystemText>

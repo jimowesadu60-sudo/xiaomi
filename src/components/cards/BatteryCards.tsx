@@ -4,7 +4,7 @@ import { BatteryWarning, Lightbulb, VolumeX, Leaf } from "lucide-react";
 export function BatteryWarningSequence() {
   return (
     <>
-      <AIBubble>
+      <AIBubble delay={0.6}>
         <SystemText>
           当前 能源箱 电量较低，预计还能支持全功能模式约 35 分钟。
         </SystemText>
@@ -47,7 +47,7 @@ export function BatteryWarningSequence() {
 export function EcoModeSuccessSequence() {
   return (
     <>
-      <AIBubble>
+      <AIBubble delay={0.6}>
         <div className="glass-card rounded-xl p-4 shadow-lg border border-secondary/20 relative overflow-hidden bg-secondary/5">
           <div className="absolute top-0 right-0 p-3 opacity-30">
             <Leaf className="w-12 h-12 text-secondary" />

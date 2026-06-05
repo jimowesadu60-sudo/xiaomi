@@ -14,8 +14,7 @@ export function ReturnChecklistSequence() {
 
   return (
     <>
-      <AIBubble>
-
+      <AIBubble delay={0.6}>
         <SystemText>
           本次露营预约将在{" "}
           <span className="text-primary font-semibold">19:30</span>{" "}
@@ -56,7 +55,7 @@ export function ReturnChecklistSequence() {
           </div>
         </div>
       </AIBubble>
-      <AIBubble showAvatar={false}>
+      <AIBubble showAvatar={false} delay={1.2}>
         <SystemText>我已为你生成返程路线。</SystemText>
         <div className="relative overflow-hidden rounded-2xl shadow-sm border border-surface-variant/30 bg-white mt-2">
           <div className="h-32 w-full bg-surface-container-high relative">
@@ -84,7 +83,7 @@ export function ReturnChecklistSequence() {
           </div>
         </div>
       </AIBubble>
-      <AIBubble showAvatar={false}>
+      <AIBubble showAvatar={false} delay={1.8}>
         <SystemText>本次露营已结束。你对这次露营体验满意吗？</SystemText>
         {!feedback && (
           <div className="flex gap-2 justify-center py-2 mt-1">
@@ -113,7 +112,7 @@ export function ReturnChecklistSequence() {
       {feedback && (
         <>
           <UserBubble>{feedback}</UserBubble>
-          <AIBubble showAvatar={false}>
+          <AIBubble showAvatar={false} delay={0.6}>
             <div className="bg-secondary/10 border border-secondary/20 p-3 rounded-2xl flex gap-2 mt-1">
               <Lightbulb className="w-5 h-5 text-secondary shrink-0" />
               <p className="text-xs text-on-secondary-container">
